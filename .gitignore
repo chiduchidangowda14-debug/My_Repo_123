@@ -1,0 +1,9 @@
+# Eclipse
+.project
+.classpath
+.settings/
+# Test outputs
+.test-outputs/
+surefire-reports/
+# Maven Local repo
+.m2/
