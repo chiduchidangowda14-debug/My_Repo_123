@@ -3,6 +3,22 @@
   <groupId>Tricentis</groupId>
   <artifactId>Demowebshop</artifactId>
   <version>0.0.1-SNAPSHOT</version>
+   <build>
+    <pluginManagement>
+      <plugins>
+        <plugin>
+          <groupId>org.apache.maven.plugins</groupId>
+          <artifactId>maven-surefire-plugin</artifactId>
+          <version>3.6.0-M1</version>
+          <configuration>
+          <suiteXmlFiles>
+          <suiteXmlFile>SmokeTestFile.xml</suiteXmlFile>
+          </suiteXmlFiles>
+          </configuration>
+        </plugin>
+      </plugins>
+    </pluginManagement>
+  </build>
   <dependencies>
   <dependency>
     <groupId>com.aventstack</groupId>

@@ -3,7 +3,7 @@
 .classpath
 .settings/
 # Test outputs
-.test-outputs/
+.test-output/
 surefire-reports/
 # Maven Local repo
 .m2/
